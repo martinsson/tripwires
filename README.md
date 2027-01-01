@@ -26,7 +26,7 @@ measures:
 | `class-length` | 500 lines |
 | `parameters` | 9 (a tenth parameter; `self`/`cls` not counted) |
 | `nesting-depth` | 6 nested blocks |
-| `files-per-dir` | 10 `.py` files, `tests/` excluded |
+| `files-per-dir` | 11 `.py` files, `tests/` excluded |
 | `suppressions` | 30 `noqa` / `type: ignore` / `pragma: no cover` in the repo |
 | `skipped-tests` | 5 `skip` / `xfail` |
 | `swallowed-exceptions` | 5 bare `except:` or `except X: pass` |
